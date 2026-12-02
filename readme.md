@@ -180,6 +180,7 @@ No widget UI. Tools exposed over MCP for when the agent needs to *do* something 
 - [ergut/mcp-bigquery-server](https://github.com/ergut/mcp-bigquery-server) - Read-only BigQuery for LLMs. ★ 140 `mit`
 - [haris-musa/excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) - Excel file manipulation. ★ 3.9k `mit` `🏠`
 - [antvis/mcp-server-chart](https://github.com/antvis/mcp-server-chart) - 25+ chart types via AntV. ★ 4.1k `mit`
+- 🎖️ [TruckerFetch](https://truckerfetch.com/mcp) - Research dated U.S. motor carrier authority and observed insurance filings with Pro. `truckerfetch.com/api/mcp` `oauth2`
 
 ### AI and ML
 
