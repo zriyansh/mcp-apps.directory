@@ -196,6 +196,7 @@ No widget UI. Tools exposed over MCP for when the agent needs to *do* something 
 - 🎖️ [Resend](https://github.com/resend/resend-mcp) - Transactional email. Self-hosted only, run with `npx resend-mcp`. `🏠`
 
 ### Search
+- [Solo Lemon MCP for Ukrainian Founder News](https://sololemonx.com/en/mcp-guide) - Search Ukrainian founder news, guides, and the solo lemon Telegram archive. `sololemonx.com/mcp` `none`
 
 - 🎖️ [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) - Official Brave search server. ★ 1.1k
 - [openags/paper-search-mcp](https://github.com/openags/paper-search-mcp) - Academic search across arXiv, PubMed, bioRxiv. ★ 1.6k
