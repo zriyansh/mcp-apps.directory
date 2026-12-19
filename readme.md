@@ -186,6 +186,7 @@ No widget UI. Tools exposed over MCP for when the agent needs to *do* something 
 - 🎖️ [ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp) - Voice generation, conversational AI. ★ 1.4k `mit`
 - 🎖️ [Hugging Face MCP](https://github.com/huggingface/hf-mcp-server) - Search models, datasets, spaces. ★ 241 `mit`
 - [awkoy/replicate-flux-mcp](https://github.com/awkoy/replicate-flux-mcp) - Image and SVG generation via Replicate Flux. ★ 105 `mit`
+- [Zebracat](https://www.zebracat.ai) - AI video generator for short-form video and UGC ads via ChatGPT plugin, MCP, API, and web app. `oauth2`
 
 ### Scheduling
 
