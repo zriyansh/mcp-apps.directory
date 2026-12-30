@@ -197,6 +197,7 @@ No widget UI. Tools exposed over MCP for when the agent needs to *do* something 
 
 ### Search
 
+- 🎖️ [Altworthy](https://altworthy.com/agents) - Finds alternatives to Big Tech apps and checks who owns them against dated sources. `altworthy.com/mcp` `oauth2`
 - 🎖️ [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) - Official Brave search server. ★ 1.1k
 - [openags/paper-search-mcp](https://github.com/openags/paper-search-mcp) - Academic search across arXiv, PubMed, bioRxiv. ★ 1.6k
 
